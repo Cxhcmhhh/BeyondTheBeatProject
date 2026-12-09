@@ -1,0 +1,94 @@
+{
+  "videos": [
+    {
+      "file": "static/videos/glass.mp4",
+      "source": "LYRICSUPP/MultimediaSupp/vis_videos/glass.mp4",
+      "sha256": "49e69e71bd4926701fee26c6c5089baf116ca246a12f30b960f047578d9f62ec"
+    },
+    {
+      "file": "static/videos/brave.mp4",
+      "source": "LYRICSUPP/MultimediaSupp/vis_videos/brave.mp4",
+      "sha256": "844e73ae5c5373a3b7102ad75f9d2faddc1768668e4f88566dbc1e8f63ad28b9"
+    },
+    {
+      "file": "static/videos/sadness1.mp4",
+      "source": "LYRICSUPP/MultimediaSupp/vis_videos/sadness1.mp4",
+      "sha256": "f22b217936cdd257f3d13982ec6f05fc96ab2a96e9124a69a9aaa0e68fa5b147"
+    },
+    {
+      "file": "static/videos/fail.mp4",
+      "source": "LYRICSUPP/MultimediaSupp/vis_videos/fail.mp4",
+      "sha256": "7ea82a657ed8c58a25439dfd7753523bb6b7be996298de5185ecca232e6d48af"
+    },
+    {
+      "file": "static/videos/someone_clip2.mp4",
+      "source": "LYRICSUPP/MultimediaSupp/vis_videos/someone_clip2.mp4",
+      "sha256": "a4efa50e860482292906c11f74ad6f8693b0f482ad4d11759af62e0c302da20c"
+    },
+    {
+      "file": "static/videos/someone_clip1.mp4",
+      "source": "LYRICSUPP/MultimediaSupp/vis_videos/someone_clip1.mp4",
+      "sha256": "4ed390ad01c15dd5fd3ac84e2b5b1da611e2093eaa043bf2360966bb55ed4320"
+    },
+    {
+      "file": "static/videos/snowman_clip1.mp4",
+      "source": "LYRICSUPP/MultimediaSupp/vis_videos/snowman_clip1.mp4",
+      "sha256": "59c29f59792c0b0959245b233683a2954767551fd94ae493f9fc636cc8e988be"
+    },
+    {
+      "file": "static/videos/thousand_clip1.mp4",
+      "source": "LYRICSUPP/MultimediaSupp/vis_videos/thousand_clip1.mp4",
+      "sha256": "49d8242abc2d76af8ac3219aa9f6afb1275c22601a65993c819e066465b40e9a"
+    },
+    {
+      "file": "static/videos/comparison1.mp4",
+      "source": "LYRICSUPP/MultimediaSupp/vis_videos/comparison1.mp4",
+      "sha256": "260e877bb044ef7e9cae997e19429d69d6e6ec39b5b1bb55b16aee6e5b56e7f9"
+    },
+    {
+      "file": "static/videos/joy1.mp4",
+      "source": "LYRICSUPP/MultimediaSupp/vis_videos/joy1.mp4",
+      "sha256": "a75946591720b26aa356f8fe649c7a0be29f198699ddb3196ca35f9a5989a357"
+    },
+    {
+      "file": "static/videos/comparison2.mp4",
+      "source": "LYRICSUPP/MultimediaSupp/vis_videos/comparison2.mp4",
+      "sha256": "f44308f767e5853228365d0e0601838f94c868890a0f48ba22550e22ed814ea4"
+    },
+    {
+      "file": "static/videos/rolling.mp4",
+      "source": "LYRICSUPP/MultimediaSupp/vis_videos/rolling.mp4",
+      "sha256": "e7bb0a6d37cf19c800650f30f2a028ab8256bdbc7a58b7d843df02e85cfd4aea"
+    },
+    {
+      "file": "static/videos/no.mp4",
+      "source": "LYRICSUPP/MultimediaSupp/vis_videos/no.mp4",
+      "sha256": "015b50ee5f0d40353e42d348f95821db6a5052a89f631714276458c0e880ed98"
+    },
+    {
+      "file": "static/videos/gravity.mp4",
+      "source": "LYRICSUPP/MultimediaSupp/vis_videos/gravity.mp4",
+      "sha256": "f5751e5749c08cbaf37e345e130fdaa7c3518e8e9a9f3f33b770908c04a36714"
+    }
+  ],
+  "figures": [
+    {
+      "file": "static/images/teaser.png",
+      "source": "31682_Beyond_the_Beat_Integrat-2.pdf",
+      "page": 2,
+      "note": "Cropped motivating examples, rendered at 3x"
+    },
+    {
+      "file": "static/images/method.png",
+      "source": "31682_Beyond_the_Beat_Integrat-2.pdf",
+      "page": 4,
+      "note": "Cropped framework, rendered at 4x"
+    }
+  ],
+  "notes": "Posters extracted at 1 second from the corresponding source videos. PDF files copied unchanged.",
+  "favicon": {
+    "file": "static/images/favicon.ico",
+    "source": "https://github.com/Cxhcmhhh/AtomicDanceProject/blob/main/static/images/favicon.ico",
+    "git_blob_sha": "34a02b916a578b70ad14cacb27683c3dc29d3d1c"
+  }
+}
